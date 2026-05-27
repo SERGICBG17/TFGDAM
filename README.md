@@ -17,6 +17,8 @@ Trabajo de Fin de Grado — Ciclo Superior DAM · IES Luis Vives · 2025-26.
 
 ---
 
+<img width="1536" height="1024" alt="Portada_Menu_Torrente" src="https://github.com/user-attachments/assets/44c201df-be85-444f-b1da-32c56a5afc6a" />
+
 ## Descripción general
 
 **Ibermon** es un videojuego RPG 2D de captura y combate de criaturas ambientado en localidades reales de la Comunidad de Madrid: Fuenlabrada, Leganés y Getafe. La estética pixel art rinde homenaje a las entregas clásicas de Pokémon en Game Boy Advance y Nintendo DS, adaptando el género a un contexto local con humor y referencias culturales propias.
