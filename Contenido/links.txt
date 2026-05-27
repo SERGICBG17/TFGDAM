@@ -1,0 +1,8 @@
+Repositorios:
+API: https://github.com/SERGICBG17/ApiIbermon
+Juego Unity: https://github.com/Daaviidzz/Ibermon
+Web: https://github.com/Daaviidzz/ParteFrontTFG
+
+Kahoot:https://create.kahoot.it/details/kahoottfgibermon/e0c5d3f8-5f0a-4b5b-b246-5c9e4699c90b?drawer=
+Dirección de la Web:http://vms.iesluisvives.org:25014
+Dirección de la api:http://vms.iesluisvives.org:25013
